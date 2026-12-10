@@ -1,0 +1,32 @@
+disease,nutrient,should_be,weight
+Cholesterol,saturated_fat_g,lower,2
+Cholesterol,fibre_g,higher,2
+Type 2 Diabetes,fibre_g,higher,2
+Type 2 Diabetes,added_sugar_g,lower,2
+Type 2 Diabetes,carbs_g,lower,1
+Type 2 Diabetes,saturated_fat_g,lower,1
+Hypertension,sodium_mg,lower,2
+Hypertension,potassium_mg,higher,2
+Hypertension,magnesium_mg,higher,1
+Hypertension,calcium_mg,higher,1
+Hypertension,fibre_g,higher,1
+Hypertension,saturated_fat_g,lower,1
+CKD,sodium_mg,lower,2
+CKD,protein_g,lower,1
+CKD,fibre_g,higher,1
+Osteoporosis,calcium_mg,higher,2
+Osteoporosis,protein_g,higher,1
+NAFLD,added_sugar_g,lower,2
+NAFLD,saturated_fat_g,lower,2
+NAFLD,kcal,lower,1
+NAFLD,fibre_g,higher,1
+Gout,added_sugar_g,lower,2
+Gout,kcal,lower,1
+Obesity,kcal,lower,2
+Obesity,added_sugar_g,lower,2
+Obesity,fibre_g,higher,1
+Dental Caries,added_sugar_g,lower,2
+Cardiovascular Disease (CVD),sodium_mg,lower,2
+Cardiovascular Disease (CVD),saturated_fat_g,lower,2
+Cardiovascular Disease (CVD),added_sugar_g,lower,1
+Cardiovascular Disease (CVD),fibre_g,higher,1

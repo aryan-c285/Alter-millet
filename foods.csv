@@ -1,0 +1,219 @@
+food,match,source,kcal,protein_g,carbs_g,fibre_g,saturated_fat_g,added_sugar_g,sodium_mg,potassium_mg,calcium_mg,magnesium_mg,phosphorus_mg,grams_per_cup,grams_per_piece
+UNSUPPORTED mixes,(cake|brownie|pudding|pancake|muffin|baking|bread|biscuit|soup|seasoning|gravy) mix|bisquick|cake meal mix|cookie mix|cookie crumb|coco pop|pudding.*mix|pie filling|tomato soup|frosting|cookie dough|candy|oreo|graham|rice noodle|sipa noodle|pizza dough|baby food|vegemite,UNSUPPORTED,0,0,0,0,0,0,0,0,0,0,0,100,5
+Irish cream,irish cream,"USDA value (typed in, check)",327,3,25,0,8.7,20,80,30,40,3,40,240,5
+Spirit or liqueur,liqueur|whisk(e)?y|\brum\b|vodka|brandy|cognac|bourbon|kahlua|creme de|amaretto|sherry,"USDA value (typed in, check)",290,0,22,0,0,22,5,5,1,1,3,240,5
+Ice cream,ice cream,"USDA value (typed in, check)",207,3.5,23,0.7,6.8,17,80,199,128,14,105,132,5
+Coffee,coffee|espresso,No nutrition counted,0,0,0,0,0,0,0,0,0,0,0,100,5
+Canned beans or chickpeas,garbanzo|chickpeas?\b(?! flour)|black beans?|kidney beans?|white beans?,"USDA value (typed in, check)",139,8.5,17,7,0.2,0,250,300,45,45,140,170,5
+Starch,potato starch|arrowroot,"USDA value (typed in, check)",357,0.5,85,2,0,0,10,10,20,3,15,140,5
+Semolina (farina),farina|cream of wheat,IFCT 2017 A022,333.652,11.38,68.43,9.72,0.089,0,2.31,284.0,29.38,37.89,119.0,167,5
+Cheese,jack cheese,"USDA value (typed in, check)",403,23.5,3,0,19.5,0,680,80,720,27,470,113,25
+Peanut butter,(peanut|cashew|almond|nut) butter,"USDA value (typed in, check)",588,25,14,6,10.3,6,430,649,43,154,358,258,5
+No nutrition counted,cream (of )?tartar|vanilla flavor|vanilla$|\bmsg\b|ajinomoto|xanthan|\bbasil|oregano|thyme|\bdill|marjoram|rosemary|\bsage\b|tarragon|chives?\b|\bherbs?\b|camphor|watercress|guar gum|flavoring|jalapeno|amchur|frangelico|cooking spray|peppermint|wattle|tabasco|vegetable broth|vegetable stock|baking ammonia,No nutrition counted,0,0,0,0,0,0,0,0,0,0,0,100,5
+Sugar substitute,splenda|stevia|erythritol|sweetener|sucralose|sugar substitute,No nutrition counted,0,0,0,0,0,0,0,0,0,0,0,30,5
+Cream cheese,cream cheese|neufchatel|mascarpone,"USDA value (typed in, check)",350,6.2,5.5,0,20.2,0,314,132,97,9,107,232,227
+Sour cream,sour cream|creme fraiche,"USDA value (typed in, check)",198,2.4,4.6,0,10.1,0,31,125,101,10,76,230,5
+Heavy cream,(heavy|whipping|double|whipped).*cream,"USDA value (typed in, check)",340,2.8,2.8,0,23,0,27,95,66,7,58,238,5
+Buttermilk,buttermilk|kefir,"USDA value (typed in, check)",40,3.3,4.8,0,0.55,0,190,151,116,11,89,245,5
+Plant milk,(soy|soya|rice|oat|almond) ?milk,"USDA value (typed in, check)",43,2.6,4.5,0.4,0.3,2,45,120,120,15,50,244,5
+Unsweetened chocolate,(?<!white )(unsweetened|baking|bitter)\b.*chocolate,"USDA value (typed in, check)",642,14.3,12,16.6,32,0,24,830,101,327,400,132,28
+Milk chocolate,milk chocolate,"USDA value (typed in, check)",535,7.7,56,3.4,18.5,48,79,372,189,63,208,170,28
+"Toffee, caramel or butterscotch",toffee|caramel|butterscotch,"USDA value (typed in, check)",480,3,70,0,15,60,280,150,80,10,70,170,10
+Marshmallow,marshmallow,"USDA value (typed in, check)",318,1.8,81,0.1,0.1,58,80,5,3,2,8,50,7
+"Bread flour, cake flour or plain flour",(bread|cake|plain|self[- ]r(a)?ising|pastry|strong|white) flour|maida flour,IFCT 2017 A018,351.816,10.36,74.27,2.76,0.099,0,1.54,148.0,20.4,30.69,110.0,125,5
+Egg white,egg ?whites?|egg substitute,IFCT 2017 M002,44.694,10.84,0.0,0.0,0.0,0,166.0,152.0,5.64,11.42,15.81,243,33
+Egg yolk,egg ?yolks?,IFCT 2017 M003,296.845,15.74,0.0,0.0,8.58,0,46.33,118.0,116.0,13.17,549.0,243,17
+Water chestnut,water chestnut,IFCT 2017 F016,95.602,0.86,21.46,3.02,0.087,0,13.08,382.0,37.15,57.43,62.83,140,10
+Pineapple,pineapple,IFCT 2017 E053,43.021,0.52,9.42,3.46,0.051,0,1.43,143.0,10.88,12.68,13.56,165,900
+Soy sauce,soy ?a? sauce|soya sauce|tamari|kecap|ketjap,"USDA value (typed in, check)",53,8.1,4.1,0.8,0.1,0,5493,435,33,74,166,255,5
+Hoisin or brown sauce,hoisin|teriyaki|brown sauce,"USDA value (typed in, check)",220,3.3,41,2.8,0.6,27,1615,119,32,24,38,256,5
+Ketchup,ketchup|catsup|tomato sauce|salsa,"USDA value (typed in, check)",101,1,26,0.3,0,20,907,281,15,13,26,240,5
+Mayonnaise,mayonnaise,"USDA value (typed in, check)",680,1,0.6,0,11.7,0,635,20,8,1,21,220,5
+Miso,miso\b,"USDA value (typed in, check)",198,12.8,20,5.4,1,0,3728,210,57,48,159,275,5
+Margarine,margarine,"USDA value (typed in, check)",717,0.2,0.7,0,15.2,0,700,18,3,3,5,227,5
+Syrup,(corn|golden|maple|agave|chocolate|date) ?syrup|treacle|syrup|agave,"USDA value (typed in, check)",290,0,76,0,0,74,40,60,30,8,10,325,5
+Jam,\bjams?\b|preserves|marmalade|jelly|apple butter,"USDA value (typed in, check)",270,0.4,66,1,0,48,32,77,20,4,19,320,5
+"Cranberry, dried",dried.*cranberr|craisin|sweetened.*cranberr,"USDA value (typed in, check)",308,0.2,77.5,5.3,0,65,5,49,9,4,8,120,5
+Cranberry,cranberr,"USDA value (typed in, check)",46,0.5,8.4,3.6,0,0,2,80,8,6,11,100,5
+Blueberry,blueberr|huckleberr,"USDA value (typed in, check)",57,0.7,12.1,2.4,0,0,1,77,6,6,12,148,5
+Raspberry,raspberr,"USDA value (typed in, check)",52,1.2,5.4,6.5,0,0,1,151,25,22,29,123,5
+Blackberry,blackberr,IFCT 2017 E013,54.254,0.92,10.64,4.35,0.195,0,1.21,205.0,23.81,30.9,20.08,144,5
+Glace cherry,glace cherr|candied|maraschino,"USDA value (typed in, check)",320,0.5,80,1,0,65,30,50,30,5,10,200,5
+Cherry,cherr(y|ies)(?! tomato),IFCT 2017 E014,59.751,1.49,11.87,2.12,0.125,0,1.64,165.0,23.88,14.37,25.31,155,8
+Pecan,pecan,"USDA value (typed in, check)",691,9.2,4.3,9.6,6.2,0,0,410,70,121,277,109,5
+Hazelnut,hazelnut,"USDA value (typed in, check)",628,15,7,9.7,4.5,0,0,680,114,163,290,115,5
+Fig,\bfigs?\b,IFCT 2017 E020,81.501,2.03,16.28,4.64,0.089,0,2.37,231.0,78.52,26.18,21.62,150,40
+Prune,prune,"USDA value (typed in, check)",240,2.2,56.8,7.1,0.1,0,2,732,43,41,69,174,9
+Poppy seed,poppy,IFCT 2017 G032,422.562,20.31,12.37,26.68,2.074,0,25.35,646.0,1372.0,393.0,804.0,140,5
+Sunflower or pumpkin seed,(sunflower|pumpkin) seed,IFCT 2017 H020,586.281,23.53,6.85,10.8,6.159,0,1.9,559.0,176.0,413.0,752.0,140,5
+Chocolate or plain yeast,yeast,"USDA value (typed in, check)",325,40.4,14.3,26.9,1,0,51,955,30,54,637,150,7
+Cornmeal,corn ?meal|polenta,"USDA value (typed in, check)",362,8.1,69.6,7.3,0.5,0,35,287,6,127,241,138,5
+Bran cereal,bran (cereal|flake)|all-?bran|bran flake cereal,"USDA value (typed in, check)",300,12,50,25,0.7,15,300,800,200,250,800,60,5
+Wheat bran,\bbran\b,"USDA value (typed in, check)",216,15.6,21.7,42.8,0.6,0,2,1182,73,611,1013,58,5
+Wheat germ,wheat germ,"USDA value (typed in, check)",360,23.2,38.6,13.2,1.7,0,12,892,39,239,842,115,5
+Matzo meal,matzo,"USDA value (typed in, check)",395,10,80.7,3,0.2,0,0,112,13,25,89,115,5
+Rye flour,rye flour,"USDA value (typed in, check)",340,10,60,14,0.2,0,2,374,24,63,207,102,5
+Feta or halloumi,feta|halloumi,"USDA value (typed in, check)",290,17,3,0,15.5,0,1050,70,550,20,350,150,5
+Cottage or ricotta cheese,cottage cheese|ricotta,"USDA value (typed in, check)",140,11,3.5,0,5,0,200,105,150,10,155,240,5
+Cheese,cheese|parmesan|gorgonzola,"USDA value (typed in, check)",403,23.5,3,0,19.5,0,680,80,720,27,470,113,25
+Tofu,tofu,"USDA value (typed in, check)",120,13,1.5,1.5,1,0,14,180,250,45,150,250,400
+Edamame,edamame,"USDA value (typed in, check)",121,11.9,3.7,5.2,0.6,0,6,436,63,64,169,155,5
+Spinach,spinach,IFCT 2017 C033,24.379,2.14,2.05,2.38,0.183,0,42.55,625.0,82.29,86.97,32.59,30,5
+Cauliflower,cauliflower,IFCT 2017 D036,22.945,2.15,2.03,3.71,0.117,0,30.72,329.0,25.16,23.08,47.33,107,600
+Broccoli (as cauliflower),broccoli,IFCT 2017 D036,22.945,2.15,2.03,3.71,0.117,0,30.72,329.0,25.16,23.08,47.33,90,300
+Celery,celery,IFCT 2017 D037,16.491,0.98,2.33,2.09,0.063,0,10.68,298.0,38.73,17.12,44.84,101,40
+Zucchini,zucchini|courgette,IFCT 2017 D077,20.076,1.1,2.33,2.3,0.119,0,0.4,178.0,17.26,15.41,21.38,124,200
+Cabbage,cabbage|bok choy|pak choi,IFCT 2017 C015,21.511,1.36,3.25,2.76,0.047,0,14.98,233.0,51.76,17.99,30.15,89,900
+Bamboo shoot,bamboo,IFCT 2017 D002,16.252,1.33,1.67,1.55,0.041,0,1.12,422.0,10.0,8.28,39.63,150,5
+Beetroot,\bbeet,IFCT 2017 F001,35.612,1.95,6.18,3.31,0.031,0,69.44,306.0,17.28,33.21,36.33,136,100
+Pumpkin,pumpkin,IFCT 2017 D066,23.184,0.84,4.0,2.56,0.045,0,8.81,253.0,23.06,10.43,22.18,245,5
+Leek or shallot,leek|shallot,IFCT 2017 D058,25.574,2.07,2.99,5.21,0.092,0,15.52,312.0,31.12,66.71,28.53,89,40
+Kimchi,kimchi,"USDA value (typed in, check)",15,1.1,0.8,1.6,0,0,498,151,33,14,24,150,5
+Lychee,lychee,IFCT 2017 E035,53.776,0.99,11.41,1.34,0.091,0,0.54,161.0,5.77,14.58,23.32,190,10
+Sweetcorn,corn kernel|sweet ?corn|^corn$|baby corn,IFCT 2017 A008,96.797,4.16,16.42,3.3,0.123,0,2.23,297.0,6.37,36.51,121.0,154,5
+Olive,\bolives?\b(?! oil),"USDA value (typed in, check)",115,0.8,2.8,3.2,1.9,0,735,8,88,4,3,135,4
+Tahini,tahini,"USDA value (typed in, check)",595,17,11.9,9.3,7.5,0,115,414,426,95,732,240,5
+Sultana,sultana|currant,IFCT 2017 E058,296.606,2.76,68.79,4.56,0.121,0,10.16,913.0,51.83,28.32,93.3,145,0.5
+Stout or beer,stout|\bbeer\b,"USDA value (typed in, check)",43,0.5,3.6,0,0,0,4,27,4,6,14,240,5
+Nutella,nutella|hazelnut spread,"USDA value (typed in, check)",539,6.3,57.5,3,10.6,54,41,407,107,64,152,300,5
+Soy flour,soya? flour,"USDA value (typed in, check)",434,37.8,22,9.6,3,0,13,2515,206,429,494,84,5
+Gluten flour,gluten flour|vital wheat gluten,"USDA value (typed in, check)",370,75,13.2,0.6,0.3,0,29,100,142,25,260,120,5
+Spelt or kamut flour,spelt|kamut,IFCT 2017 A019,320.268,10.57,64.17,11.36,0.206,0,2.04,311.0,30.94,125.0,315.0,120,5
+Rhubarb,rhubarb,"USDA value (typed in, check)",21,0.9,2.7,1.8,0.1,0,4,288,86,12,14,122,5
+Quinoa,quinoa,IFCT 2017 A009,328.394,13.11,53.65,14.66,0.57,0,4.5,474.0,198.0,119.0,212.0,170,5
+Berries,^berry|berries|lingonberr,IFCT 2017 E063,24.618,0.97,3.4,2.5,0.066,0,1.19,140.0,15.28,15.53,26.31,145,5
+Chia seed,chia|salba,"USDA value (typed in, check)",486,16.5,7.7,34.4,3.3,0,16,407,631,335,860,160,5
+Pear,\bpears?\b,IFCT 2017 E051,37.524,0.36,8.09,4.48,0.076,0,1.64,106.0,6.55,7.61,6.74,140,150
+Plum,\bplums?\b,IFCT 2017 E054,56.883,0.64,12.1,2.07,0.02,0,1.55,162.0,7.61,7.79,13.83,165,60
+Melon,cantaloupe|muskmelon,IFCT 2017 E045,23.184,0.42,4.24,1.51,0.093,0,14.94,206.0,9.8,11.62,17.28,160,500
+Brazil nut,brazil nut|macadamia,IFCT 2017 H005,582.696,18.78,25.46,3.86,7.816,0,9.0,635.0,34.0,307.0,500.0,133,4
+Kale,\bkale\b,IFCT 2017 C033,24.379,2.14,2.05,2.38,0.183,0,42.55,625.0,82.29,86.97,32.59,67,5
+Parsnip,parsnip,IFCT 2017 F002,33.222,0.95,5.55,4.18,0.088,0,52.33,273.0,35.09,16.73,43.06,130,100
+UNSUPPORTED millet,fonio,UNSUPPORTED,0,0,0,0,0,0,0,0,0,0,0,100,5
+Millet milk or gruel,(foxtail|barnyard|proso|sorghum|jowar|little|ragi|finger)( millet)? (raw )?(milk|gruel),Estimate: 10% jowar,33.413,0.997,6.768,1.022,0.016,0.0,0.542,32.8,2.76,13.3,27.4,240,5
+Multi millet mix,multi ?-?millet|^millet (flour|rawa),"Average of jowar, ragi, bajra (IFCT) and foxtail (your dataset)",336.592,10.098,64.47,10.06,0.554,0.0,4.72,346.5,112.487,121.0,265.75,0,5
+Foxtail millet,foxtail|korra,"Your dataset, with estimated saturated fat and minerals",343.5,12.3,61.6,7.35,0.86,0,4.6,250,31,81,290,0,5
+Barnyard millet,barnyard|\bsama\b|samvat|samak,"Your dataset, with estimated saturated fat and minerals",322.5,10.85,66.9,11.35,0.58,0,5,180,20,82,280,0,5
+Proso millet,proso,"Your dataset, with estimated saturated fat and minerals",382,10.8,71.6,3.5,0.84,0,8.2,113,14,153,206,0,5
+Sorghum idli mix,sorghum instant idli mix,"Estimate: 71% jowar + 29% urad dal, 200 g packet",331.219,13.766,62.843,10.716,0.196,0.0,9.323,568.41,35.74,144.6,303.29,165,200
+Tutti frutti,tutti ?frutti,Estimate,300,0,75,1,0,65,50,50,20,5,10,150,5
+Soya chunks,soya chunk,"USDA value (typed in, check)",345,52,20,13,0.2,0,5,2300,350,290,700,60,5
+Phyllo dough,phyllo,"USDA value (typed in, check); 454 g package assumed",299,7.1,50.7,1.9,1.47,0,483,74,11,15,75,100,454
+Egg roll wrapper,egg roll wrapper|samosa pastry,"USDA value (typed in, check); 454 g package assumed",291,9.8,56.1,1.8,0.26,0,572,82,47,20,81,100,454
+UNSUPPORTED ready-made,rice cake|wrapper|pastry|pie crust|whipped topping|^topping|vegetable broth,UNSUPPORTED,0,0,0,0,0,0,0,0,0,0,0,100,5
+Millet milk,(sorghum|little millet|ragi) milk,Estimate: 10% jowar,33.413,0.997,6.768,1.022,0.016,0.0,0.542,32.8,2.76,13.3,27.4,240,5
+Rose water,rose ?water|rose petal,No nutrition counted,0,0,0,0,0,0,0,0,0,0,0,100,5
+Coconut milk,coconut milk,"USDA value (typed in, check)",197,2,2.8,0,18.9,0,13,220,18,46,96,226,5
+Water,\bwater\b(?!mel| chestnut)|^ice\b|ice cube,No nutrition counted,0,0,0,0,0,0,0,0,0,0,0,240,30
+Salt,\bsalt\b(?!ed),"USDA value (typed in, check)",0,0,0,0,0,0,38758,8,24,1,0,288,1
+Baking soda,baking soda|^soda|\beno\b|bicarbonate,"USDA value (typed in, check)",0,0,0,0,0,0,27360,0,0,0,0,220,5
+Baking powder,baking powder,"USDA value (typed in, check)",0,0,0,0,0,0,10600,20,5876,27,2191,220,5
+No nutrition counted,essence|extract|food col|food grade|colou?ring|foil|saffron|citric|vinegar|stock|curry lea|bay lea|\bmint\b|asafoetida|hing\b|microgreen|matcha|coffee|star anise|mace|radish|asparagus|cucumber|truffle|lemon juice|lime|lemon|orange zest|paprika,No nutrition counted,0,0,0,0,0,0,0,0,0,0,0,100,5
+Sesame oil,sesame oil,IFCT 2017 T004,900,0.0,0.0,0.0,16.25,0,0.0,0.0,0.0,0.0,0.0,218,5
+Coconut oil,coconut oil,IFCT 2017 T001,900,0.0,0.0,0.0,90.86,0,0.0,0.0,0.0,0.0,0.0,218,5
+Olive oil,olive oil,"USDA value (typed in, check)",884,0,0,0,13.8,0,2,1,1,0,0,216,5
+Ghee,\bghee\b|clarified butter,IFCT 2017 T013,900,0.0,0.0,0.0,71.02,0,0.0,0.0,0.0,0.0,0.0,205,5
+Cooking oil,\boil\b,IFCT 2017 T012,900,0.0,0.0,0.0,11.39,0,0.0,0.0,0.0,0.0,0.0,218,5
+Shortening,shortening,"USDA value (typed in, check)",884,0,0,0,25,0,0,0,0,0,0,205,5
+Butter,\bbutter\b(?! ?milk),"USDA value (typed in, check)",717,0.85,0.1,0,51.4,0,11,24,24,2,24,227,5
+Condensed milk,condensed,"USDA value (typed in, check)",321,7.9,54.4,0,5.5,44,127,371,284,26,253,306,397
+Evaporated milk,evaporated,"USDA value (typed in, check)",134,6.8,10,0,4.6,0,106,303,261,24,203,252,354
+Milk powder,milk powder|powdered milk|dry milk,"USDA value (typed in, check)",496,26.3,38.4,0,16.7,0,371,1330,912,85,776,128,5
+Khoa,khoya|khoa|khova|mawa,IFCT 2017 L004,315.966,16.34,16.53,0.0,12.936,0,48.1,536.0,602.0,58.53,476.0,200,5
+Paneer,pan[ei]+r,IFCT 2017 L003,257.887,18.86,12.41,0.0,8.851,0,18.04,63.53,476.0,26.62,330.0,230,5
+Skim milk or yogurt,non-?fat,"USDA value (typed in, check)",40,4.2,5.4,0,0.1,0,50,180,140,12,115,245,5
+Yogurt or curd (as whole milk),yogh?urt|\bcurds?\b,IFCT 2017 L002,72.897,3.26,4.94,0.0,2.707,0,25.46,115.0,118.0,8.28,96.56,245,5
+Milk,\bmilk\b,IFCT 2017 L002,72.897,3.26,4.94,0.0,2.707,0,25.46,115.0,118.0,8.28,96.56,244,5
+Half and half,^half,"USDA value (typed in, check)",131,3.1,4.3,0,7,0,61,132,107,10,95,242,5
+Cream,cream(?! milk)(?!.*milk),"USDA value (typed in, check)",240,2.5,4,0,14,0,40,100,80,8,70,240,5
+White chocolate,white chocolate,"USDA value (typed in, check)",539,5.9,59,0,19.4,45,90,286,199,12,176,170,5
+Chocolate (dark),chocolate|choco chip,"USDA value (typed in, check)",540,6,50,7,20,48,20,560,56,146,206,170,5
+Cocoa powder,cocoa,"USDA value (typed in, check)",228,19.6,24.7,33.2,8.1,0,21,1524,128,499,734,86,5
+Molasses,molasses,"USDA value (typed in, check)",290,0,75,0,0,75,37,1464,205,242,31,337,5
+Honey,honey,"USDA value (typed in, check)",304,0.3,82,0.2,0,82,4,52,6,2,4,340,5
+Powdered sugar,(powdered|icing|confection\w*) ?.? ?sugar|sugar powder,"USDA value (typed in, check)",389,0,99.8,0,0,99.8,1,2,1,0,0,120,5
+Jaggery,jaggery,IFCT 2017 I001,353.728,1.85,84.87,0.0,0.069,84.9,25.38,488.0,107.0,115.0,74.53,187,15
+Sugar,\bsugar\b,"USDA value (typed in, check)",387,0,100,0,0,100,1,2,1,0,0,200,5
+Sweetened coconut,\bsweetened.*coconut,"USDA value (typed in, check)",501,2.9,37.8,9.9,31,36,262,337,15,50,107,93,5
+"Coconut, dry",(dry|dried|powder|desiccated|shredded|flaked).*coconut|coconut (powder|grating),IFCT 2017 H006,624.044,7.27,8.01,15.88,43.138,0,16.68,739.0,32.0,97.21,203.0,85,5
+"Coconut, fresh",coconut,IFCT 2017 H007,408.939,3.84,6.3,10.42,28.048,0,8.12,246.0,8.0,35.0,67.73,80,5
+Almond,almond|badam,IFCT 2017 H001,609.226,18.41,3.04,13.06,4.358,0,1.5,699.0,228.0,318.0,446.0,120,1.2
+Pistachio,pista,IFCT 2017 H018,539.436,23.35,15.82,10.64,4.043,0,6.93,1053.0,135.0,149.0,537.0,120,0.7
+Cashew and mixed nuts,cashew|dry ?fruits|\bnuts\b(?<!ground nuts),IFCT 2017 H005,582.696,18.78,25.46,3.86,7.816,0,9.0,635.0,34.0,307.0,500.0,125,1.5
+Peanut,peanut|ground ?nut,IFCT 2017 H012,520.076,23.65,17.27,10.38,8.144,0,12.21,679.0,54.0,197.0,391.0,146,1
+Walnut,walnut,IFCT 2017 H021,671.367,14.92,10.14,5.39,5.208,0,1.33,457.0,105.0,180.0,400.0,117,5
+Sesame seed,sesame,IFCT 2017 H011,519.598,21.7,10.83,16.99,6.43,0,15.43,460.0,1283.0,372.0,754.0,144,5
+Flax seed,flax|linseed,IFCT 2017 H014,443.834,18.55,10.99,26.17,2.968,0,32.93,655.0,257.0,349.0,445.0,160,5
+Melon seed (as sunflower seed),watermelon seed,IFCT 2017 H020,586.281,23.53,6.85,10.8,6.159,0,1.9,559.0,176.0,413.0,752.0,140,5
+Raisin,\braisins?\b,IFCT 2017 E058,296.606,2.76,68.79,4.56,0.121,0,10.16,913.0,51.83,28.32,93.3,145,0.5
+Date,\bdates?\b,"IFCT 2017 E017; sugar 63 g typed in, check",320.268,2.45,74.91,8.95,0.097,63,3.27,804.0,71.2,73.79,73.02,150,8
+Dried apricot,apricot,IFCT 2017 E005,315.727,3.17,72.63,3.32,0.2,0,3.94,285.0,28.57,14.04,72.02,130,6
+Mango,mango,IFCT 2017 E036,41.826,0.54,8.18,1.88,0.17,0,1.34,144.0,15.77,13.35,11.07,165,200
+Banana,banana,IFCT 2017 E012,105.163,1.23,23.63,1.94,0.114,0,0.85,306.0,5.07,34.98,24.32,150,118
+Strawberry,strawberr,IFCT 2017 E063,24.618,0.97,3.4,2.5,0.066,0,1.19,140.0,15.28,15.53,26.31,150,12
+Apple,apple(?! ?gourd),IFCT 2017 E001,62.38,0.29,13.11,2.59,0.154,0,1.43,116.0,13.68,8.09,10.44,125,150
+Tamarind,tamarind,IFCT 2017 E064,288.48,2.92,67.35,5.31,0.027,0,24.92,836.0,149.0,82.73,113.0,240,10
+Orange,orange juice|orange,IFCT 2017 E047,37.285,0.7,7.92,1.29,0.037,0,1.47,164.0,19.52,11.05,12.9,240,130
+Avocado,avocado,IFCT 2017 E007,144.359,2.95,1.75,6.69,1.237,0,2.81,377.0,28.48,48.14,63.14,150,150
+Wine,wine,"USDA value (typed in, check)",82,0.1,2.6,0,0,0,5,71,8,10,18,235,5
+Liqueur,liqueur,"USDA value (typed in, check)",320,0,35,0,0,35,5,10,1,1,1,240,5
+Bajra (pearl millet),bajra|pearl millet,IFCT 2017 A003,347.992,10.96,61.78,11.49,0.875,0,4.11,365.0,27.35,124.0,289.0,0,5
+Ragi (finger millet),ragi|finger millet,IFCT 2017 A010,320.746,7.16,66.82,11.18,0.317,0,4.75,443.0,364.0,146.0,210.0,0,5
+Little millet,little millet,IFCT 2017 A016,346.319,10.13,65.55,7.72,0.589,0,4.77,105.0,16.06,91.41,130.0,0,5
+Kodo millet,kodo,IFCT 2017 A017,331.74,8.92,66.19,6.39,0.246,0,3.35,94.0,15.27,122.0,101.0,0,5
+Jowar (sorghum),sorghum|jowar,IFCT 2017 A005,334.13,9.97,67.68,10.22,0.163,0,5.42,328.0,27.6,133.0,274.0,0,5
+UNSUPPORTED unnamed millet,\bmillets?\b|^barnyard|sama ke,UNSUPPORTED,0,0,0,0,0,0,0,0,0,0,0,100,5
+Urad dal,urad|udad|black ?gram|black lentil,IFCT 2017 B003,324.092,23.06,51.0,11.93,0.276,0,18.88,1157.0,55.67,173.0,375.0,200,5
+Moong dal,moong|mung|green gram|yellow lentil,IFCT 2017 B010,325.765,23.88,52.59,9.37,0.247,0,10.14,1268.0,43.13,155.0,416.0,200,5
+Masoor dal,masoor|red lentil|lentil,IFCT 2017 B013,322.419,24.35,52.53,10.43,0.091,0,10.27,786.0,44.32,74.69,310.0,200,5
+Toor dal,toor|red gram|yellow split,IFCT 2017 B021,330.784,21.7,55.23,9.06,0.257,0,18.01,1395.0,71.73,119.0,328.0,200,5
+"Dal, unnamed (as toor dal)",^dh?al$|^daal$,IFCT 2017 B021,330.784,21.7,55.23,9.06,0.257,0,18.01,1395.0,71.73,119.0,328.0,200,5
+Besan or chana dal,besan|chickpea flour|gram flour|bengal|chan+a,IFCT 2017 B001,329.111,21.55,46.72,15.15,0.469,0,20.83,957.0,46.32,118.0,325.0,0,5
+Poha,poha|rice flake,IFCT 2017 A011,353.728,7.44,76.75,3.46,0.284,0,2.58,148.0,9.19,77.92,195.0,90,5
+"Rice, parboiled",par-?boiled|idli rice,IFCT 2017 A014,351.577,7.81,77.16,3.74,0.15,0,3.16,142.0,8.11,26.72,140.0,185,5
+Rice flour,rice flour,IFCT 2017 A015,356.358,7.94,78.24,2.81,0.184,0,2.34,108.0,7.49,19.3,96.0,158,5
+Rice rava,idli rava,IFCT 2017 A015,356.358,7.94,78.24,2.81,0.184,0,2.34,108.0,7.49,19.3,96.0,170,5
+Rice,\brice\b,IFCT 2017 A015,356.358,7.94,78.24,2.81,0.184,0,2.34,108.0,7.49,19.3,96.0,185,5
+Semolina,semolina|\bra[vw]a\b|sooji|suji,IFCT 2017 A022,333.652,11.38,68.43,9.72,0.089,0,2.31,284.0,29.38,37.89,119.0,167,5
+Vermicelli,vermicelli,IFCT 2017 A023,332.696,9.7,70.39,9.28,0.065,0,2.71,163.0,19.42,34.18,99.0,100,5
+Barley,\bbarley\b,IFCT 2017 A004,315.727,10.94,61.29,15.64,0.232,0,7.56,268.0,28.64,48.97,178.0,184,5
+Oats,\boats?\b|oatmeal,"USDA value (typed in, check)",379,13.2,57.6,10.1,1.1,0,6,362,52,138,410,90,5
+Sago or tapioca,sago|tapioca|sabudana,"USDA value (typed in, check)",358,0.2,88.7,0.9,0,0,1,11,20,1,7,152,5
+Cornflour,corn ?flour|cornstarch|custard powder,"USDA value (typed in, check)",381,0.3,90.4,0.9,0,0,9,3,2,3,13,128,5
+White bread,bread,"USDA value (typed in, check)",266,8.9,46.6,2.7,0.7,5,490,115,144,23,98,45,28
+Maida,purpose flour|maida|refined wheat,IFCT 2017 A018,351.816,10.36,74.27,2.76,0.099,0,1.54,148.0,20.4,30.69,110.0,125,5
+Wheat flour,wheat flour|\batta\b,IFCT 2017 A019,320.268,10.57,64.17,11.36,0.206,0,2.04,311.0,30.94,125.0,315.0,120,5
+Wheat flour (plain),^flour$,IFCT 2017 A018,351.816,10.36,74.27,2.76,0.099,0,1.54,148.0,20.4,30.69,110.0,125,5
+Egg,\beggs?\b,IFCT 2017 M001,134.799,13.28,0.0,0.0,2.958,0,123.0,138.0,49.44,12.01,185.0,243,50
+Beef,beef,IFCT 2017 O025,212.476,20.56,0.0,0.0,7.046,0,45.59,367.0,6.5,22.24,201.0,225,5
+Lamb,lamb,IFCT 2017 O014,200.765,18.24,0.0,0.0,6.916,0,45.65,336.0,5.46,21.31,195.0,225,5
+Chicken,chicken,IFCT 2017 N002,199.809,18.18,0.0,0.0,1.071,0,64.59,263.0,18.37,22.55,186.0,140,5
+Spring onion,(green|spring) onion|scallion,IFCT 2017 D058,25.574,2.07,2.99,5.21,0.092,0,15.52,312.0,31.12,66.71,28.53,100,15
+Onion,onion,IFCT 2017 G017,48.04,1.5,9.56,2.45,0.061,0,5.5,171.0,21.03,17.96,32.34,160,110
+Tomato,tomato,IFCT 2017 D075,18.881,0.76,3.2,1.58,0.048,0,11.86,167.0,8.9,11.86,15.45,180,100
+Sweet potato,sweet potato,IFCT 2017 F013,108.987,1.33,24.25,3.99,0.066,0,29.6,345.0,27.5,17.37,42.96,133,150
+Potato,potato,IFCT 2017 F006,69.79,1.54,14.89,1.71,0.044,0,4.11,541.0,9.52,24.07,43.42,150,150
+Carrot,carrot,IFCT 2017 F002,33.222,0.95,5.55,4.18,0.088,0,52.33,273.0,35.09,16.73,43.06,128,60
+Peas,\bpeas?\b,IFCT 2017 D061,81.262,7.25,11.88,6.32,0.019,0,3.66,249.0,28.24,40.11,55.95,145,5
+Green beans,beans?\b,IFCT 2017 D050,22.228,2.12,2.63,4.18,0.067,0,9.18,317.0,49.9,34.98,45.9,110,6
+Capsicum,capsicum|bell pepper,IFCT 2017 D033,16.252,1.11,1.84,2.06,0.077,0,1.84,154.0,14.75,11.84,23.0,149,120
+Eggplant,eggplant,IFCT 2017 D031,25.335,1.48,3.52,3.98,0.071,0,3.55,247.0,16.59,21.0,32.56,82,400
+Yam,\byam\b,IFCT 2017 F018,83.413,2.18,17.65,4.08,0.043,0,15.28,463.0,16.19,30.4,49.46,150,250
+Bottle gourd,bottle gourd,IFCT 2017 D007,10.994,0.53,1.68,2.12,0.041,0,1.46,124.0,15.42,10.93,16.01,115,5
+Mixed vegetables,mixed vegetables,IFCT 2017 D050,22.228,2.12,2.63,4.18,0.067,0,9.18,317.0,49.9,34.98,45.9,120,5
+Mushroom,mushroom,IFCT 2017 J001,27.486,3.68,1.98,3.11,0.063,0,7.72,318.0,18.38,18.3,87.11,90,5
+Fenugreek leaves,methi,IFCT 2017 C020,34.417,3.68,2.17,4.9,0.199,0,47.01,226.0,274.0,63.67,53.05,30,5
+Parsley,parsley,IFCT 2017 C028,72.897,5.55,9.43,3.87,0.345,0,53.08,466.0,288.0,49.18,78.56,60,5
+Coriander leaves,coriander lea|cilantro|fresh coriander|chopped coriander|^coriander$,IFCT 2017 G009,31.071,3.52,1.93,4.66,0.228,0,37.0,546.0,146.0,72.68,64.69,20,5
+Green chilli,(green|small).*chil|chil.*paste,IFCT 2017 G008,42.304,2.36,5.86,4.77,0.129,0,2.5,341.0,18.45,29.51,50.91,120,4
+Ginger,ginger,IFCT 2017 G014,54.971,2.22,8.97,5.36,0.231,0,10.03,407.0,18.88,54.66,44.36,96,5
+Garlic,garlic,IFCT 2017 G011,123.805,6.92,21.93,5.22,0.034,0,9.42,430.0,20.08,27.08,119.0,136,4
+Cumin,cumin|jeera,IFCT 2017 G025,304.493,13.91,22.62,30.35,0.619,0,125.0,1886.0,878.0,442.0,382.0,96,5
+Cardamom,cardam,IFCT 2017 G020,255.019,8.1,47.76,23.1,0.624,0,15.51,1262.0,378.0,330.0,132.0,96,0.3
+Turmeric,turmeric,IFCT 2017 G033,280.593,7.66,49.22,21.38,1.634,0,24.41,2374.0,122.0,260.0,276.0,100,5
+Chilli powder,chil|cayenne|piri,IFCT 2017 G022,236.616,12.69,29.46,31.15,1.141,0,19.45,2245.0,99.83,231.0,280.0,100,1
+Black pepper,pepper,IFCT 2017 G031,217.495,10.12,36.22,33.16,0.654,0,24.08,1487.0,405.0,196.0,144.0,100,5
+Mustard seed,mustard,IFCT 2017 H013,509.56,19.51,16.8,14.1,2.112,0,3.97,694.0,402.0,266.0,715.0,120,5
+Fenugreek seed,fenugreek,IFCT 2017 G026,234.943,25.41,10.57,47.55,0.77,0,40.2,891.0,135.0,167.0,435.0,120,5
+Clove,clove,IFCT 2017 G023,186.663,5.86,18.73,34.52,2.679,0,183.0,1434.0,567.0,334.0,83.1,100,0.1
+Spice mix (as coriander seed),masala|curry powder|chat powder|sambar powder|caraway|coriander|cinnamon|fennel|saunf|anise|spice|aniseed|ajwain,IFCT 2017 G024,268.881,10.66,12.98,44.81,0.952,0,34.41,1473.0,718.0,343.0,293.0,90,1
