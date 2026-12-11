@@ -348,6 +348,67 @@ def find_swaps(recipe, rules, millets):
     return original, results, left_out
 
 
+MIN_EACH = 0           # with several conditions, a swap must score at least this for every one of them
+
+
+def find_swaps_multi(recipe, rules_by_disease, millets):
+    """Millet swaps for someone with one or more conditions.
+
+    Each swap is scored for every condition. The combined score is the average of those scores.
+    A swap is recommended only if the average is at least MIN_SCORE and it is not worse
+    (below MIN_EACH) for any single condition.
+    Returns (original, swaps, cannot_check), where cannot_check lists the conditions that need a
+    sugar amount the original recipe does not give. If that list is not empty, nothing is recommended.
+    """
+    original = calculate(recipe, recipe["dish"])
+    cannot_check = [d for d, rules in rules_by_disease.items() if original["sugar_unknown"] and uses_sugar(rules)]
+    if cannot_check or not rules_by_disease:
+        return original, [], cannot_check
+
+    per_disease = {d: {r["recipe"]["id"]: r for r in find_swaps(recipe, rules, millets)[1]} for d, rules in rules_by_disease.items()}
+    wanted = {}                                  # nutrient -> {"higher", "lower"}, from all chosen conditions
+    for rules in rules_by_disease.values():
+        for rule in rules:
+            wanted.setdefault(rule["nutrient"], set()).add(rule["should_be"])
+
+    swaps = []
+    for mid in set.intersection(*(set(s) for s in per_disease.values())):
+        scores = {d: per_disease[d][mid]["score"] for d in rules_by_disease}
+        first = next(iter(per_disease.values()))[mid]
+        values = {n: (old, new) for d in per_disease for n, old, new, _ in per_disease[d][mid]["details"]}
+        details = []
+        for n in NUTRIENTS:                      # one row per nutrient, in a fixed order
+            if n not in values:
+                continue
+            old, new = values[n]
+            change = (new - old) / max(new, old, BASE[n])
+            if len(wanted[n]) > 1:
+                details.append((n, old, new, None))          # one condition wants more, another wants less
+            else:
+                details.append((n, old, new, change if "higher" in wanted[n] else -change))
+        swaps.append({"recipe": first["recipe"], "score": round(sum(scores.values()) / len(scores)), "scores": scores,
+                      "worst": min(scores.values()), "details": details,
+                      "skipped": sorted({x for d in per_disease for x in per_disease[d][mid]["skipped"]}),
+                      "notes": list(dict.fromkeys(x for d in per_disease for x in per_disease[d][mid]["notes"])),
+                      "high": list(dict.fromkeys(x for d in per_disease for x in per_disease[d][mid]["high"]))})
+    swaps.sort(key=lambda s: (-s["score"], -s["worst"]))
+    return original, swaps, []
+
+
+def recommended(swaps):
+    """The swaps worth suggesting: good on average and not worse for any chosen condition."""
+    return [s for s in swaps if s["score"] >= MIN_SCORE and s["worst"] >= MIN_EACH]
+
+
+def conflicts(rules_by_disease):
+    """Nutrients where one chosen condition wants more and another wants less, such as protein for CKD and osteoporosis."""
+    out = {}
+    for d, rules in rules_by_disease.items():
+        for rule in rules:
+            out.setdefault(rule["nutrient"], {}).setdefault(rule["should_be"], []).append(d)
+    return {n: sides for n, sides in out.items() if len(sides) > 1}
+
+
 def pick(title, options):
     """Let the user choose by number. With a long list, they can type part of a name to search."""
     print(f"\n{title}")

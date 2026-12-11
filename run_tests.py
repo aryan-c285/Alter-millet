@@ -62,6 +62,16 @@ check("At least 75% of recipes are within 25% of their own calories", bool(check
 check("Every recipe shown has grain, flour or dal to replace", all(ms.grain_weight(r) >= ms.MIN_GRAIN for r in ready))
 check("Only the same dish is suggested", all(ms.kind(s["recipe"]["name"]) == ms.kind(r["name"]) for r in ready for rule in rules.values() for s in ms.find_swaps(r, rule, millets)[1]))
 
+same = all(sorted((s["recipe"]["id"], s["score"]) for s in ms.recommended(ms.find_swaps_multi(r, {d: rule}, millets)[1]))
+           == sorted((s["recipe"]["id"], s["score"]) for s in ms.find_swaps(r, rule, millets)[1] if s["score"] >= ms.MIN_SCORE)
+           for r in ready[:60] for d, rule in rules.items()
+           if not (ms.calculate(r, r["dish"])["sugar_unknown"] and ms.uses_sugar(rule)))
+check("One condition gives the same swaps through the multi-condition code", same)
+three = {d: rules[d] for d in ("Type 2 Diabetes", "Hypertension", "CKD")}
+multi = [s for r in ready[:60] for s in ms.recommended(ms.find_swaps_multi(r, three, millets)[1])]
+check("With several conditions, swaps are not worse for any of them", multi and all(s["worst"] >= ms.MIN_EACH and s["score"] >= ms.MIN_SCORE for s in multi))
+check("CKD and osteoporosis conflict on protein", list(ms.conflicts({d: rules[d] for d in ("CKD", "Osteoporosis")})) == ["protein_g"])
+
 path = ms.HERE / "test_results.csv"
 try:
     with open(path, "w", newline="", encoding="utf-8-sig") as f:
